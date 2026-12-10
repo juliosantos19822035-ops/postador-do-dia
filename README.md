@@ -6,7 +6,7 @@ Ferramenta própria para postar o conteúdo do dia nas redes sociais, sem pagar 
 
 1. **De madrugada**, a Muse produz o conteúdo do dia (vídeo ou imagem + legenda).
 2. **De manhã**, o Julio baixa cada postagem para uma pasta no PC dele, uma subpasta por post.
-3. **Quando ele quiser**, ele aciona o programa e ele posta — **no máximo 4 postagens por dia, somando todas as redes**.
+3. **Quando ele quiser**, ele aciona o programa e ele posta — **no máximo 4 postagens por dia em cada rede** (4 no YouTube, 4 no Instagram, 4 no TikTok, 4 no Facebook e 4 no X — não 4 no total).
 
 ## A pasta do dia
 
@@ -47,6 +47,6 @@ Se o teste mostrar os posts certinhos, o passo 2 é ligar a primeira rede de ver
 ## Regras
 
 - Nada é postado sem estar na pasta com o arquivo `pronto.txt`.
-- No máximo 4 postagens por dia, somando todas as redes.
+- No máximo 4 postagens por dia em cada rede (4 no YouTube, 4 no Instagram, 4 no TikTok, 4 no Facebook e 4 no X — não 4 no total).
 - As senhas e chaves das redes ficam só no PC, num arquivo local — **nunca** vão para este repositório.
 - Os vídeos postados continuam com o selo de "conteúdo de IA" nas redes, como sempre.
